@@ -1,0 +1,25 @@
+# IDE files
+.idea/
+.vscode/
+
+# Backend
+target/
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Environment files (passwords/settings)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
